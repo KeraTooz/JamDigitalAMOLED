@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.JamDigitalAMOLED" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/pure_black</item>
+        <item name="android:colorBackground">@color/pure_black</item>
+        <item name="android:statusBarColor">@color/pure_black</item>
+        <item name="android:navigationBarColor">@color/pure_black</item>
+        <item name="colorPrimary">@color/clock_blue</item>
+        <item name="colorSecondary">@color/clock_yellow</item>
+    </style>
+</resources>

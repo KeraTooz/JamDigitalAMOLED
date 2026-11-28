@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <!-- Merah -->
+    <FrameLayout
+        android:id="@+id/swatchRed"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="10dp"
+        android:background="@drawable/bg_swatch_circle"
+        android:backgroundTint="@color/clock_red"
+        android:clickable="true"
+        android:contentDescription="@string/color_red"
+        android:focusable="true">
+
+        <ImageView
+            android:id="@+id/checkRed"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_check"
+            android:visibility="gone"
+            app:tint="@color/clock_white" />
+    </FrameLayout>
+
+    <!-- Kuning -->
+    <FrameLayout
+        android:id="@+id/swatchYellow"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="10dp"
+        android:background="@drawable/bg_swatch_circle"
+        android:backgroundTint="@color/clock_yellow"
+        android:clickable="true"
+        android:contentDescription="@string/color_yellow"
+        android:focusable="true">
+
+        <ImageView
+            android:id="@+id/checkYellow"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_check"
+            android:visibility="gone"
+            app:tint="@color/pure_black" />
+    </FrameLayout>
+
+    <!-- Hijau -->
+    <FrameLayout
+        android:id="@+id/swatchGreen"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="10dp"
+        android:background="@drawable/bg_swatch_circle"
+        android:backgroundTint="@color/clock_green"
+        android:clickable="true"
+        android:contentDescription="@string/color_green"
+        android:focusable="true">
+
+        <ImageView
+            android:id="@+id/checkGreen"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_check"
+            android:visibility="gone"
+            app:tint="@color/pure_black" />
+    </FrameLayout>
+
+    <!-- Biru -->
+    <FrameLayout
+        android:id="@+id/swatchBlue"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="10dp"
+        android:background="@drawable/bg_swatch_circle"
+        android:backgroundTint="@color/clock_blue"
+        android:clickable="true"
+        android:contentDescription="@string/color_blue"
+        android:focusable="true">
+
+        <ImageView
+            android:id="@+id/checkBlue"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_check"
+            android:visibility="gone"
+            app:tint="@color/clock_white" />
+    </FrameLayout>
+
+    <!-- Putih -->
+    <FrameLayout
+        android:id="@+id/swatchWhite"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="@drawable/bg_swatch_circle"
+        android:backgroundTint="@color/clock_white"
+        android:clickable="true"
+        android:contentDescription="@string/color_white"
+        android:focusable="true">
+
+        <ImageView
+            android:id="@+id/checkWhite"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_check"
+            android:visibility="gone"
+            app:tint="@color/pure_black" />
+    </FrameLayout>
+
+</LinearLayout>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jam Digital AMOLED</string>
+
+    <string name="cd_open_settings">Buka Pengaturan Warna</string>
+    <string name="cd_battery_icon">Ikon Baterai</string>
+    <string name="cd_padlock_icon">Ikon Gembok Layar</string>
+
+    <string name="battery_format">%1$d%%</string>
+
+    <string name="settings_title">Pengaturan Jam</string>
+    <string name="settings_subtitle">Atur warna tampilan &amp; kunci layar</string>
+
+    <string name="section_color_time">Warna Jam</string>
+    <string name="section_color_date">Warna Tanggal</string>
+    <string name="section_color_battery">Warna Baterai</string>
+
+    <string name="color_red">Merah</string>
+    <string name="color_yellow">Kuning</string>
+    <string name="color_green">Hijau</string>
+    <string name="color_blue">Biru</string>
+    <string name="color_white">Putih</string>
+
+    <string name="padlock_title">Kunci Layar Menyala</string>
+    <string name="padlock_status_on">ON — Layar tetap menyala terus</string>
+    <string name="padlock_status_off">OFF — Ikuti timer tidur HP</string>
+</resources>
